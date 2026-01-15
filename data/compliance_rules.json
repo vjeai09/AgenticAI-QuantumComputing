@@ -1,0 +1,27 @@
+[
+  {
+    "rule_id": "COMP-001",
+    "description": "High-value transactions from Nigeria require additional verification",
+    "applies_to": "country=NG,amount>1000"
+  },
+  {
+    "rule_id": "COMP-002",
+    "description": "Brazil transactions over 5000 USD require tax documentation",
+    "applies_to": "country=BR,amount>5000"
+  },
+  {
+    "rule_id": "COMP-003",
+    "description": "Mastercard transactions from India over 2000 require enhanced KYC",
+    "applies_to": "country=IN,card_type=Mastercard,amount>2000"
+  },
+  {
+    "rule_id": "COMP-004",
+    "description": "International transactions over 10000 USD trigger AML screening",
+    "applies_to": "amount>10000,country!=US"
+  },
+  {
+    "rule_id": "COMP-005",
+    "description": "Visa card usage in high-risk countries requires real-time verification",
+    "applies_to": "card_type=Visa,country=NG|BR"
+  }
+]

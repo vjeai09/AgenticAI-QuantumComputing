@@ -1,0 +1,16 @@
+incident_id,affected_region,symptom,start_time
+INC-2024000,LATAM,Database connection pool exhausted,2026-01-02T18:06:01.643Z
+INC-2024001,LATAM,High error rate on card validation service,2025-12-09T08:17:59.157Z
+INC-2024002,ASIA-PACIFIC,Compliance service slow response time,2026-01-14T01:40:46.317Z
+INC-2024003,EU-WEST,Payment processor maintenance window,2025-12-14T14:41:59.170Z
+INC-2024004,EU-WEST,Database connection pool exhausted,2025-12-06T15:26:21.897Z
+INC-2024005,LATAM,High error rate on card validation service,2026-01-10T20:01:17.140Z
+INC-2024006,EU-WEST,High error rate on card validation service,2025-12-14T07:11:14.635Z
+INC-2024007,US-EAST,Payment processor maintenance window,2025-12-03T02:45:23.497Z
+INC-2024008,AFRICA,Payment processor maintenance window,2026-01-11T05:12:59.764Z
+INC-2024009,ASIA-PACIFIC,Compliance service slow response time,2025-12-22T18:44:23.922Z
+INC-2024010,EU-WEST,Elevated latency in risk engine,2026-01-12T03:08:34.887Z
+INC-2024011,EU-WEST,Database connection pool exhausted,2025-12-12T18:29:38.274Z
+INC-2024012,EU-WEST,High error rate on card validation service,2026-01-15T00:55:37.447Z
+INC-2024013,US-EAST,Elevated latency in risk engine,2025-12-04T14:22:00.455Z
+INC-2024014,EU-WEST,High error rate on card validation service,2026-01-07T11:02:36.743Z

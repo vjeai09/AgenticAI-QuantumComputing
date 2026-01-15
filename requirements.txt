@@ -1,0 +1,6 @@
+# App dependencies
+streamlit
+dimod
+# Optional: AWS Braket SDK for quantum solver
+amazon-braket-ocean-plugin  # Only needed if using AWS Braket
+matplotlib

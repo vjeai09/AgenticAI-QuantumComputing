@@ -1,0 +1,12 @@
+{
+  "00": "Transaction approved",
+  "05": "Do not honor - issuer declined",
+  "51": "Insufficient funds",
+  "54": "Expired card",
+  "57": "Transaction not permitted to cardholder",
+  "61": "Exceeds withdrawal amount limit",
+  "62": "Restricted card - suspicious activity",
+  "65": "Exceeds withdrawal frequency limit",
+  "91": "Issuer or switch inoperative",
+  "96": "System malfunction"
+}
