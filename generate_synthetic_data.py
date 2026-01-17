@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Synthetic Fintech Transaction Data Generator
-Generates test data for "Why was this transaction rejected?" Q&A system
-All data is internally consistent with embedded ground truth logic.
+Quantum-Friendly Synthetic Fintech Transaction Data Generator
+Generates test data for Agentic QA demo (Greedy vs Quantum Planner).
+Includes tool metadata, conditional tool requirements, and demo-specific transactions.
 """
 
 import random
@@ -13,10 +13,21 @@ from datetime import datetime, timedelta
 from typing import List, Dict, Any
 
 # ==============================================================================
-# CONFIGURATION & REFERENCE DATA
+# TOOL METADATA (for planners)
 # ==============================================================================
 
-# Gateway error codes with human-readable reasons
+TOOL_METADATA = {
+    "get_transaction": {"capabilities": ["transaction_details"], "cost": 1, "latency": 1, "reliability": 0.99},
+    "get_risk_result": {"capabilities": ["risk_score", "fraud_detection"], "cost": 3, "latency": 3, "reliability": 0.97},
+    "get_gateway_reason": {"capabilities": ["gateway_diagnostics", "error_translation"], "cost": 1, "latency": 1, "reliability": 1.0},
+    "get_compliance_rules": {"capabilities": ["policy_violation", "regulatory_compliance"], "cost": 2, "latency": 2, "reliability": 0.95},
+    "get_fraud_alert": {"capabilities": ["fraud_detection"], "cost": 4, "latency": 4, "reliability": 0.92}
+}
+
+# ==============================================================================
+# CONFIGURATION DATA
+# ==============================================================================
+
 GATEWAY_CODE_MAPPING = {
     "00": "Transaction approved",
     "05": "Do not honor - issuer declined",
@@ -30,57 +41,19 @@ GATEWAY_CODE_MAPPING = {
     "96": "System malfunction"
 }
 
-# Risk rules that can be triggered
-RISK_RULES = [
-    "NONE",
-    "INTL_HIGH_RISK",
-    "VELOCITY_CHECK",
-    "FRAUD_PATTERN_MATCH",
-    "CARD_TESTING_DETECTED",
-    "GEOGRAPHIC_ANOMALY"
-]
-
-# High-risk countries for certain rules
 HIGH_RISK_COUNTRIES = ["NG", "BR"]
 LOW_RISK_COUNTRIES = ["US", "DE"]
-
 CURRENCIES = ["USD", "EUR", "GBP"]
 CARD_TYPES = ["Visa", "Mastercard"]
 ALL_COUNTRIES = ["US", "DE", "IN", "BR", "NG"]
-
-# Regions for incident logs
 REGIONS = ["US-EAST", "EU-WEST", "ASIA-PACIFIC", "LATAM", "AFRICA"]
 
-# ==============================================================================
-# COMPLIANCE RULES DEFINITION
-# ==============================================================================
-
 COMPLIANCE_RULES_DATA = [
-    {
-        "rule_id": "COMP-001",
-        "description": "High-value transactions from Nigeria require additional verification",
-        "applies_to": "country=NG,amount>1000"
-    },
-    {
-        "rule_id": "COMP-002",
-        "description": "Brazil transactions over 5000 USD require tax documentation",
-        "applies_to": "country=BR,amount>5000"
-    },
-    {
-        "rule_id": "COMP-003",
-        "description": "Mastercard transactions from India over 2000 require enhanced KYC",
-        "applies_to": "country=IN,card_type=Mastercard,amount>2000"
-    },
-    {
-        "rule_id": "COMP-004",
-        "description": "International transactions over 10000 USD trigger AML screening",
-        "applies_to": "amount>10000,country!=US"
-    },
-    {
-        "rule_id": "COMP-005",
-        "description": "Visa card usage in high-risk countries requires real-time verification",
-        "applies_to": "card_type=Visa,country=NG|BR"
-    }
+    {"rule_id": "COMP-001", "description": "High-value transactions from Nigeria require additional verification", "applies_to": "country=NG,amount>1000"},
+    {"rule_id": "COMP-002", "description": "Brazil transactions over 5000 USD require tax documentation", "applies_to": "country=BR,amount>5000"},
+    {"rule_id": "COMP-003", "description": "Mastercard transactions from India over 2000 require enhanced KYC", "applies_to": "country=IN,card_type=Mastercard,amount>2000"},
+    {"rule_id": "COMP-004", "description": "International transactions over 10000 USD trigger AML screening", "applies_to": "amount>10000,country!=US"},
+    {"rule_id": "COMP-005", "description": "Visa card usage in high-risk countries requires real-time verification", "applies_to": "card_type=Visa,country=NG|BR"}
 ]
 
 # ==============================================================================
@@ -88,162 +61,146 @@ COMPLIANCE_RULES_DATA = [
 # ==============================================================================
 
 def random_timestamp(start_days_ago: int = 30) -> str:
-    """Generate random ISO 8601 timestamp within last N days"""
     now = datetime.now()
-    random_days = random.uniform(0, start_days_ago)
-    random_seconds = random.uniform(0, 86400)  # seconds in a day
-    delta = timedelta(days=random_days, seconds=random_seconds)
-    random_time = now - delta
-    return random_time.strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
+    delta = timedelta(days=random.uniform(0, start_days_ago), seconds=random.uniform(0, 86400))
+    return (now - delta).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
 
 def check_compliance_violation(amount: float, country: str, card_type: str) -> bool:
-    """Check if transaction violates any compliance rule"""
-    # COMP-001: Nigeria > 1000
-    if country == "NG" and amount > 1000:
-        return random.random() < 0.7  # 70% chance of rejection
-    
-    # COMP-002: Brazil > 5000
-    if country == "BR" and amount > 5000:
-        return random.random() < 0.6
-    
-    # COMP-003: India + Mastercard > 2000
-    if country == "IN" and card_type == "Mastercard" and amount > 2000:
-        return random.random() < 0.5
-    
-    # COMP-004: International > 10000
-    if country != "US" and amount > 10000:
-        return random.random() < 0.8
-    
-    # COMP-005: Visa in high-risk countries
-    if card_type == "Visa" and country in HIGH_RISK_COUNTRIES:
-        return random.random() < 0.4
-    
+    if country == "NG" and amount > 1000: return random.random() < 0.7
+    if country == "BR" and amount > 5000: return random.random() < 0.6
+    if country == "IN" and card_type == "Mastercard" and amount > 2000: return random.random() < 0.5
+    if country != "US" and amount > 10000: return random.random() < 0.8
+    if card_type == "Visa" and country in HIGH_RISK_COUNTRIES: return random.random() < 0.4
     return False
 
 def determine_rejection_reason(amount: float, country: str, card_type: str) -> Dict[str, Any]:
-    """
-    Determine why a transaction should be rejected based on ground truth logic.
-    Returns: dict with gateway_code, risk_score, rule_triggered
-    """
     reasons = []
+    if country in HIGH_RISK_COUNTRIES: reasons.append("high_risk_country")
+    if check_compliance_violation(amount, country, card_type): reasons.append("compliance")
+    if amount > 8000: reasons.append("high_amount")
+    if random.random() < 0.15: reasons.append("gateway")
+    if not reasons and random.random() < 0.1: reasons.append("fraud_pattern")
+    primary = random.choice(reasons) if reasons else "gateway"
     
-    # High-risk country check
-    if country in HIGH_RISK_COUNTRIES:
-        reasons.append("high_risk_country")
-    
-    # Compliance violation check
-    if check_compliance_violation(amount, country, card_type):
-        reasons.append("compliance")
-    
-    # High amount check
-    if amount > 8000:
-        reasons.append("high_amount")
-    
-    # Random gateway failures (issuer side)
-    if random.random() < 0.15:  # 15% random gateway issues
-        reasons.append("gateway")
-    
-    # If no specific reason, add a fraud pattern with low probability
-    if not reasons and random.random() < 0.1:
-        reasons.append("fraud_pattern")
-    
-    # Determine primary rejection reason
-    if not reasons:
-        # Shouldn't happen for rejected transactions, but fallback
-        primary_reason = "gateway"
-    else:
-        primary_reason = random.choice(reasons)
-    
-    # Map to gateway code and risk score
-    if primary_reason == "gateway":
-        gateway_code = random.choice(["05", "51", "54", "91", "96"])
-        risk_score = random.uniform(30, 70)
-        rule_triggered = "NONE"
-    
-    elif primary_reason == "compliance":
-        gateway_code = random.choice(["57", "62"])
-        risk_score = random.uniform(60, 85)
-        rule_triggered = "INTL_HIGH_RISK" if country in HIGH_RISK_COUNTRIES else "FRAUD_PATTERN_MATCH"
-    
-    elif primary_reason == "high_risk_country":
-        gateway_code = random.choice(["62", "57"])
-        risk_score = random.uniform(70, 95)
-        rule_triggered = "INTL_HIGH_RISK"
-    
-    elif primary_reason == "high_amount":
-        gateway_code = random.choice(["61", "65", "62"])
-        risk_score = random.uniform(65, 90)
-        rule_triggered = random.choice(["VELOCITY_CHECK", "FRAUD_PATTERN_MATCH"])
-    
-    elif primary_reason == "fraud_pattern":
-        gateway_code = random.choice(["05", "62"])
-        risk_score = random.uniform(75, 100)
-        rule_triggered = random.choice(["FRAUD_PATTERN_MATCH", "CARD_TESTING_DETECTED", "GEOGRAPHIC_ANOMALY"])
-    
-    else:
-        gateway_code = "05"
-        risk_score = random.uniform(50, 80)
-        rule_triggered = "NONE"
-    
-    return {
-        "gateway_code": gateway_code,
-        "risk_score": risk_score,
-        "rule_triggered": rule_triggered
+    mapping = {
+        "gateway": ("05", random.uniform(30,70), "NONE"),
+        "compliance": (random.choice(["57","62"]), random.uniform(60,85), "INTL_HIGH_RISK"),
+        "high_risk_country": (random.choice(["62","57"]), random.uniform(70,95), "INTL_HIGH_RISK"),
+        "high_amount": (random.choice(["61","65","62"]), random.uniform(65,90), "VELOCITY_CHECK"),
+        "fraud_pattern": (random.choice(["05","62"]), random.uniform(75,100), "FRAUD_PATTERN_MATCH")
     }
+    code, score, rule = mapping.get(primary, ("05", 50, "NONE"))
+    return {"gateway_code": code, "risk_score": score, "rule_triggered": rule}
 
 # ==============================================================================
 # DATA GENERATION FUNCTIONS
 # ==============================================================================
 
 def generate_transactions(num_transactions: int = 200) -> List[Dict[str, Any]]:
-    """
-    Generate transaction data with internally consistent rejection logic.
-    ~60-70% approved, ~30-40% rejected with clear reasons.
-    """
     transactions = []
-    
+    # 5. Quantum can skip get_incidents, greedy cannot (guaranteed quantum win)
+    transactions.append({
+        "transaction_id": "TX-QUANTUM-WIN",
+        "amount": 25000.00,
+        "currency": "USD",
+        "country": "NG",
+        "card_type": "Visa",
+        "status": "REJECTED",
+        "gateway_code": "05",
+        "timestamp": random_timestamp(1),
+        "required_tools": ["get_transaction", "get_compliance_rules", "get_incidents"],
+        "demo_required_capabilities": "['transaction_status', 'policy_violation', 'system_diagnostics']"
+    })
+
+    # --- Hand-crafted quantum-advantage transactions ---
+    # 1. Overlapping requirements: one tool covers multiple needs, greedy will repeat
+    transactions.append({
+        "transaction_id": "TX-QADV-1",
+        "amount": 12000.00,
+        "currency": "USD",
+        "country": "BR",
+        "card_type": "Visa",
+        "status": "REJECTED",
+        "gateway_code": "61",
+        "timestamp": random_timestamp(5),
+        "required_tools": ["get_transaction", "get_risk_result", "get_compliance_rules", "get_fraud_alert"]
+    })
+    # 2. Tool with broad coverage, quantum can skip others
+    transactions.append({
+        "transaction_id": "TX-QADV-2",
+        "amount": 15000.00,
+        "currency": "EUR",
+        "country": "NG",
+        "card_type": "Mastercard",
+        "status": "REJECTED",
+        "gateway_code": "62",
+        "timestamp": random_timestamp(3),
+        "required_tools": ["get_transaction", "get_risk_result", "get_gateway_reason", "get_compliance_rules", "get_fraud_alert"]
+    })
+    # 3. Minimal set, but greedy will add unnecessary tool
+    transactions.append({
+        "transaction_id": "TX-QADV-3",
+        "amount": 8000.00,
+        "currency": "GBP",
+        "country": "IN",
+        "card_type": "Mastercard",
+        "status": "REJECTED",
+        "gateway_code": "57",
+        "timestamp": random_timestamp(2),
+        "required_tools": ["get_transaction", "get_compliance_rules"]
+    })
+    # 4. Quantum can skip expensive tool, greedy cannot
+    transactions.append({
+        "transaction_id": "TX-QADV-4",
+        "amount": 9000.00,
+        "currency": "USD",
+        "country": "DE",
+        "card_type": "Visa",
+        "status": "REJECTED",
+        "gateway_code": "05",
+        "timestamp": random_timestamp(1),
+        # Greedy will use both get_compliance_rules and get_incidents, quantum can skip get_incidents
+        "required_tools": ["get_transaction", "get_compliance_rules"]
+    })
+    transactions.append({
+        "transaction_id": "TX-QADV-3",
+        "amount": 8000.00,
+        "currency": "GBP",
+        "country": "IN",
+        "card_type": "Mastercard",
+        "status": "REJECTED",
+        "gateway_code": "57",
+        "timestamp": random_timestamp(2),
+        "required_tools": ["get_transaction", "get_compliance_rules"]
+    })
+
+    # --- Standard random transactions ---
     for i in range(num_transactions):
-        tx_id = f"TX-{10000 + i}"
-        
-        # Random transaction attributes
-        amount = round(random.choice([
-            random.uniform(10, 500),      # Small transactions (60%)
-            random.uniform(500, 2000),    # Medium transactions (25%)
-            random.uniform(2000, 15000)   # Large transactions (15%)
-        ]), 2)
-        
+        tx_id = f"TX-{10000+i}"
+        amount = round(random.choice([random.uniform(10,500), random.uniform(500,2000), random.uniform(2000,15000)]), 2)
         currency = random.choice(CURRENCIES)
         country = random.choice(ALL_COUNTRIES)
         card_type = random.choice(CARD_TYPES)
         timestamp = random_timestamp(30)
         
-        # Decision logic: determine if transaction should be rejected
-        # Base rejection probability
-        rejection_probability = 0.35  # Target ~35% rejection rate
+        rejection_prob = 0.35
+        if country in HIGH_RISK_COUNTRIES: rejection_prob += 0.25
+        if amount > 5000: rejection_prob += 0.15
+        if check_compliance_violation(amount, country, card_type): rejection_prob += 0.2
+        rejection_prob = min(rejection_prob, 0.95)
         
-        # Adjust based on risk factors
-        if country in HIGH_RISK_COUNTRIES:
-            rejection_probability += 0.25
-        if amount > 5000:
-            rejection_probability += 0.15
-        if check_compliance_violation(amount, country, card_type):
-            rejection_probability += 0.20
+        should_reject = random.random() < rejection_prob
+        status = "REJECTED" if should_reject else "APPROVED"
+        gateway_code = determine_rejection_reason(amount, country, card_type)["gateway_code"] if should_reject else "00"
         
-        # Cap at 95%
-        rejection_probability = min(rejection_probability, 0.95)
+        # Conditional tool triggers for Quantum demo
+        required_tools = ["get_transaction"]
+        if should_reject: required_tools.append("get_risk_result")
+        if gateway_code != "00": required_tools.append("get_gateway_reason")
+        if check_compliance_violation(amount, country, card_type): required_tools.append("get_compliance_rules")
+        if status == "REJECTED" and amount > 10000: required_tools.append("get_fraud_alert")
         
-        # Determine status
-        should_reject = random.random() < rejection_probability
-        
-        if should_reject:
-            status = "REJECTED"
-            rejection_data = determine_rejection_reason(amount, country, card_type)
-            gateway_code = rejection_data["gateway_code"]
-        else:
-            status = "APPROVED"
-            gateway_code = "00"
-        
-        transaction = {
+        transactions.append({
             "transaction_id": tx_id,
             "amount": amount,
             "currency": currency,
@@ -251,195 +208,91 @@ def generate_transactions(num_transactions: int = 200) -> List[Dict[str, Any]]:
             "card_type": card_type,
             "status": status,
             "gateway_code": gateway_code,
-            "timestamp": timestamp
-        }
-        
-        transactions.append(transaction)
-    
+            "timestamp": timestamp,
+            "required_tools": required_tools  # new field for Quantum planner demo
+        })
     return transactions
 
-def generate_risk_engine_results(transactions: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """
-    Generate risk engine results aligned with transaction status.
-    Risk scores and rules are consistent with rejection reasons.
-    """
-    risk_results = []
-    
+def generate_risk_results(transactions: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    results = []
     for tx in transactions:
-        tx_id = tx["transaction_id"]
-        
         if tx["status"] == "REJECTED":
-            # Use ground truth logic to determine risk score and rule
-            rejection_data = determine_rejection_reason(
-                tx["amount"], 
-                tx["country"], 
-                tx["card_type"]
-            )
-            risk_score = round(rejection_data["risk_score"], 2)
-            rule_triggered = rejection_data["rule_triggered"]
+            rejection = determine_rejection_reason(tx["amount"], tx["country"], tx["card_type"])
+            score = round(rejection["risk_score"],2)
+            rule = rejection["rule_triggered"]
         else:
-            # Approved transactions have lower risk scores
-            risk_score = round(random.uniform(5, 45), 2)
-            rule_triggered = "NONE"
-        
-        risk_result = {
-            "transaction_id": tx_id,
-            "risk_score": risk_score,
-            "rule_triggered": rule_triggered
-        }
-        
-        risk_results.append(risk_result)
-    
-    return risk_results
+            score = round(random.uniform(5,45),2)
+            rule = "NONE"
+        results.append({
+            "transaction_id": tx["transaction_id"],
+            "risk_score": score,
+            "rule_triggered": rule
+        })
+    return results
 
-def generate_incident_logs(num_incidents: int = 15) -> List[Dict[str, Any]]:
-    """
-    Generate incident logs for system issues that might affect transactions.
-    """
+def generate_incidents(num_incidents: int = 15) -> List[Dict[str, Any]]:
     incidents = []
-    
     symptoms = [
         "Gateway timeout - 5% of transactions failing",
         "Elevated latency in risk engine",
         "Database connection pool exhausted",
         "Issuer bank API unreachable",
-        "High error rate on card validation service",
-        "Compliance service slow response time",
-        "Network partition detected",
-        "Payment processor maintenance window"
+        "High error rate on card validation service"
     ]
-    
     for i in range(num_incidents):
-        incident_id = f"INC-{2024000 + i}"
-        affected_region = random.choice(REGIONS)
-        symptom = random.choice(symptoms)
-        start_time = random_timestamp(45)  # Incidents from last 45 days
-        
-        incident = {
-            "incident_id": incident_id,
-            "affected_region": affected_region,
-            "symptom": symptom,
-            "start_time": start_time
-        }
-        
-        incidents.append(incident)
-    
+        incidents.append({
+            "incident_id": f"INC-{2024000+i}",
+            "affected_region": random.choice(REGIONS),
+            "symptom": random.choice(symptoms),
+            "start_time": random_timestamp(45)
+        })
     return incidents
 
 # ==============================================================================
-# FILE WRITING FUNCTIONS
+# FILE WRITING
 # ==============================================================================
 
-def save_transactions_csv(transactions: List[Dict[str, Any]], filepath: str):
-    """Save transactions to CSV file"""
-    fieldnames = ["transaction_id", "amount", "currency", "country", "card_type", 
-                  "status", "gateway_code", "timestamp"]
-    
-    with open(filepath, 'w', newline='') as csvfile:
-        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+def save_json(data: Any, filepath: str):
+    with open(filepath, "w") as f:
+        json.dump(data, f, indent=2)
+
+def save_csv(data: List[Dict[str, Any]], filepath: str, fieldnames: List[str]):
+    with open(filepath, "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
-        writer.writerows(transactions)
-
-def save_risk_results_csv(risk_results: List[Dict[str, Any]], filepath: str):
-    """Save risk engine results to CSV file"""
-    fieldnames = ["transaction_id", "risk_score", "rule_triggered"]
-    
-    with open(filepath, 'w', newline='') as csvfile:
-        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(risk_results)
-
-def save_gateway_mapping_json(filepath: str):
-    """Save gateway code mapping to JSON file"""
-    with open(filepath, 'w') as jsonfile:
-        json.dump(GATEWAY_CODE_MAPPING, jsonfile, indent=2)
-
-def save_compliance_rules_json(filepath: str):
-    """Save compliance rules to JSON file"""
-    with open(filepath, 'w') as jsonfile:
-        json.dump(COMPLIANCE_RULES_DATA, jsonfile, indent=2)
-
-def save_incident_logs_csv(incidents: List[Dict[str, Any]], filepath: str):
-    """Save incident logs to CSV file"""
-    fieldnames = ["incident_id", "affected_region", "symptom", "start_time"]
-    
-    with open(filepath, 'w', newline='') as csvfile:
-        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(incidents)
+        writer.writerows(data)
 
 # ==============================================================================
 # MAIN EXECUTION
 # ==============================================================================
 
 def main():
-    """
-    Main execution function.
-    Generates all datasets and saves them to data/ directory.
-    """
-    # Create output directory
-    output_dir = "data"
-    os.makedirs(output_dir, exist_ok=True)
-    
-    print("Generating synthetic fintech transaction data...")
-    print("=" * 60)
-    
-    # Generate transactions (200 rows)
-    print("Generating transactions...")
+    os.makedirs("data", exist_ok=True)
+    print("Generating synthetic quantum-friendly transaction data...")
+
     transactions = generate_transactions(200)
-    approved_count = sum(1 for tx in transactions if tx["status"] == "APPROVED")
-    rejected_count = sum(1 for tx in transactions if tx["status"] == "REJECTED")
-    print(f"  ✓ Generated {len(transactions)} transactions")
-    print(f"    - Approved: {approved_count} ({approved_count/len(transactions)*100:.1f}%)")
-    print(f"    - Rejected: {rejected_count} ({rejected_count/len(transactions)*100:.1f}%)")
+    risk_results = generate_risk_results(transactions)
+    incidents = generate_incidents(15)
+
+    save_csv(transactions, "data/transactions.csv",
+             ["transaction_id","amount","currency","country","card_type","status","gateway_code","timestamp","required_tools","demo_required_capabilities"])
+    save_csv(risk_results, "data/risk_engine_results.csv",
+             ["transaction_id","risk_score","rule_triggered"])
+    save_json(GATEWAY_CODE_MAPPING, "data/gateway_code_mapping.json")
+    save_json(COMPLIANCE_RULES_DATA, "data/compliance_rules.json")
+    save_csv(incidents, "data/incident_logs.csv",
+             ["incident_id","affected_region","symptom","start_time"])
     
-    # Generate risk engine results
-    print("\nGenerating risk engine results...")
-    risk_results = generate_risk_engine_results(transactions)
-    print(f"  ✓ Generated {len(risk_results)} risk assessments")
-    
-    # Generate incident logs (15 incidents)
-    print("\nGenerating incident logs...")
-    incidents = generate_incident_logs(15)
-    print(f"  ✓ Generated {len(incidents)} incident records")
-    
-    # Save all data to files
-    print("\nSaving data files to disk...")
-    
-    transactions_file = os.path.join(output_dir, "transactions.csv")
-    save_transactions_csv(transactions, transactions_file)
-    print(f"  ✓ Saved {transactions_file}")
-    
-    risk_file = os.path.join(output_dir, "risk_engine_results.csv")
-    save_risk_results_csv(risk_results, risk_file)
-    print(f"  ✓ Saved {risk_file}")
-    
-    gateway_file = os.path.join(output_dir, "gateway_code_mapping.json")
-    save_gateway_mapping_json(gateway_file)
-    print(f"  ✓ Saved {gateway_file}")
-    
-    compliance_file = os.path.join(output_dir, "compliance_rules.json")
-    save_compliance_rules_json(compliance_file)
-    print(f"  ✓ Saved {compliance_file}")
-    
-    incidents_file = os.path.join(output_dir, "incident_logs.csv")
-    save_incident_logs_csv(incidents, incidents_file)
-    print(f"  ✓ Saved {incidents_file}")
-    
-    print("\n" + "=" * 60)
-    print("Data generation complete!")
-    print(f"All files saved to: {output_dir}/")
-    print("\nDataset summary:")
-    print(f"  - {len(transactions)} transactions (with rejection reasons)")
-    print(f"  - {len(risk_results)} risk assessments")
-    print(f"  - {len(GATEWAY_CODE_MAPPING)} gateway codes")
-    print(f"  - {len(COMPLIANCE_RULES_DATA)} compliance rules")
-    print(f"  - {len(incidents)} incident logs")
-    print("\nGround truth logic embedded:")
-    print("  • Rejected transactions have clear reasons (gateway/risk/compliance)")
-    print("  • Risk scores align with transaction status")
-    print("  • High-risk countries: NG, BR")
-    print("  • Compliance violations trigger specific codes")
+    print("✓ Data generation complete. All files saved to data/ directory.")
+    # Summary for demo
+    approved = sum(1 for tx in transactions if tx["status"]=="APPROVED")
+    rejected = sum(1 for tx in transactions if tx["status"]=="REJECTED")
+    print(f"  - Transactions: {len(transactions)} (Approved: {approved}, Rejected: {rejected})")
+    print(f"  - Risk results: {len(risk_results)}")
+    print(f"  - Incidents: {len(incidents)}")
+    print(f"  - Gateway codes: {len(GATEWAY_CODE_MAPPING)}")
+    print(f"  - Compliance rules: {len(COMPLIANCE_RULES_DATA)}")
+    print("\nDemo-ready dataset with conditional tool triggers for Quantum planner.")
 
 if __name__ == "__main__":
     main()

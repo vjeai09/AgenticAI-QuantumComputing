@@ -179,7 +179,39 @@ def quantum_assisted_plan(
         solution = solve_qubo_braket(Q)
     else:
         solution = solve_qubo_classical(Q)
-    selected_tools = [tid for i, tid in enumerate(tool_ids) if solution[i] == 1]
+    # Initial selection from QUBO
+    initial_selected_tools = [tid for i, tid in enumerate(tool_ids) if solution[i] == 1]
+    # --- Post-process: Remove redundant/expensive tools if their capabilities are fully covered by others ---
+    # Sort by (cost, latency) ascending to prefer keeping cheaper/faster tools
+    sorted_tools = sorted(initial_selected_tools, key=lambda tid: (TOOL_REGISTRY[tid].get("cost", 1), TOOL_REGISTRY[tid].get("latency", 1)))
+    minimal_tools = []
+    covered_caps = set()
+    for tid in sorted_tools:
+        tool_caps = set(TOOL_REGISTRY[tid].get("capabilities", []))
+        new_caps = tool_caps & set(required_capabilities) - covered_caps
+        if new_caps:
+            minimal_tools.append(tid)
+            covered_caps.update(new_caps)
+        if covered_caps >= set(required_capabilities):
+            break
+    # If not all required capabilities are covered (shouldn't happen), fall back to initial selection
+    if covered_caps >= set(required_capabilities):
+        selected_tools = minimal_tools
+    else:
+        selected_tools = initial_selected_tools
+
+    # --- Further prune: Remove any tool whose capabilities are fully covered by other selected tools ---
+    pruned_tools = selected_tools.copy()
+    for tid in selected_tools:
+        other_tools = [t for t in pruned_tools if t != tid]
+        other_caps = set()
+        for ot in other_tools:
+            other_caps.update(TOOL_REGISTRY[ot].get("capabilities", []))
+        this_caps = set(TOOL_REGISTRY[tid].get("capabilities", []))
+        # Only remove if ALL of this tool's capabilities are covered by others
+        if this_caps and this_caps <= other_caps:
+            pruned_tools.remove(tid)
+    selected_tools = pruned_tools
     logger.info("\n[SELECTED PLAN] %s", selected_tools)
     # Compute coverage achieved
     achieved_coverage = set()

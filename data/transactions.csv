@@ -1,201 +1,207 @@
-transaction_id,amount,currency,country,card_type,status,gateway_code,timestamp
-TX-10000,4544.66,EUR,DE,Visa,REJECTED,62,2025-12-18T20:33:22.149Z
-TX-10001,1860.23,GBP,US,Mastercard,APPROVED,00,2025-12-30T07:49:55.077Z
-TX-10002,792.5,GBP,NG,Mastercard,REJECTED,62,2026-01-06T23:31:37.048Z
-TX-10003,491.74,USD,BR,Visa,APPROVED,00,2026-01-15T05:50:19.135Z
-TX-10004,402.95,GBP,IN,Mastercard,REJECTED,51,2026-01-02T10:50:31.196Z
-TX-10005,1240.85,EUR,IN,Mastercard,APPROVED,00,2025-12-24T17:17:37.124Z
-TX-10006,1934.71,EUR,BR,Visa,REJECTED,54,2026-01-10T11:08:03.921Z
-TX-10007,1447.35,GBP,US,Mastercard,REJECTED,96,2025-12-20T11:41:31.715Z
-TX-10008,5975.98,EUR,NG,Visa,REJECTED,62,2026-01-07T19:48:39.227Z
-TX-10009,13609.16,USD,IN,Mastercard,APPROVED,00,2026-01-04T13:45:35.396Z
-TX-10010,14293.04,USD,DE,Mastercard,REJECTED,62,2026-01-07T10:40:16.304Z
-TX-10011,264.75,USD,IN,Visa,REJECTED,91,2025-12-29T06:32:31.053Z
-TX-10012,1673.11,GBP,DE,Visa,REJECTED,05,2026-01-10T23:50:23.509Z
-TX-10013,1506.35,EUR,BR,Mastercard,REJECTED,62,2025-12-26T22:32:42.906Z
-TX-10014,708.88,GBP,IN,Mastercard,REJECTED,05,2025-12-20T01:12:45.851Z
-TX-10015,8601.97,EUR,BR,Mastercard,REJECTED,57,2025-12-23T22:03:31.788Z
-TX-10016,978.94,GBP,NG,Visa,REJECTED,57,2026-01-07T19:06:46.899Z
-TX-10017,4015.1,USD,DE,Mastercard,APPROVED,00,2026-01-08T09:16:04.037Z
-TX-10018,722.05,GBP,IN,Visa,REJECTED,05,2026-01-13T22:05:38.224Z
-TX-10019,4091.55,GBP,BR,Visa,REJECTED,62,2025-12-17T19:28:33.452Z
-TX-10020,103.08,USD,DE,Visa,REJECTED,51,2026-01-06T23:55:38.631Z
-TX-10021,3323.8,EUR,BR,Mastercard,APPROVED,00,2026-01-13T19:16:12.833Z
-TX-10022,342.91,GBP,DE,Mastercard,REJECTED,54,2025-12-30T12:10:56.445Z
-TX-10023,951.6,USD,IN,Mastercard,APPROVED,00,2026-01-11T17:45:21.299Z
-TX-10024,14896.83,EUR,IN,Visa,REJECTED,65,2025-12-27T08:04:03.020Z
-TX-10025,1609.48,EUR,US,Mastercard,REJECTED,51,2026-01-08T09:04:47.597Z
-TX-10026,1415.03,GBP,IN,Mastercard,APPROVED,00,2025-12-17T20:23:37.440Z
-TX-10027,510.79,GBP,NG,Mastercard,REJECTED,62,2025-12-22T05:01:13.919Z
-TX-10028,3542.61,GBP,BR,Visa,REJECTED,57,2026-01-07T02:38:39.928Z
-TX-10029,858.97,USD,IN,Mastercard,REJECTED,51,2025-12-28T20:04:15.138Z
-TX-10030,12941.69,EUR,BR,Visa,APPROVED,00,2026-01-09T22:59:59.035Z
-TX-10031,1445.91,USD,IN,Mastercard,APPROVED,00,2025-12-31T15:09:02.221Z
-TX-10032,14636.71,GBP,NG,Visa,REJECTED,62,2025-12-18T19:37:36.665Z
-TX-10033,207.35,USD,US,Mastercard,REJECTED,54,2026-01-03T20:36:32.790Z
-TX-10034,12093.4,GBP,IN,Mastercard,REJECTED,65,2026-01-04T20:51:51.408Z
-TX-10035,5475.29,GBP,NG,Mastercard,REJECTED,62,2026-01-07T16:28:24.572Z
-TX-10036,244.53,USD,IN,Mastercard,APPROVED,00,2025-12-28T09:13:31.843Z
-TX-10037,1289.11,GBP,BR,Mastercard,REJECTED,62,2025-12-30T06:26:56.334Z
-TX-10038,7223.12,USD,DE,Visa,REJECTED,05,2026-01-12T15:17:55.153Z
-TX-10039,1072.56,EUR,DE,Visa,APPROVED,00,2025-12-25T06:40:38.350Z
-TX-10040,345.96,EUR,BR,Mastercard,REJECTED,57,2025-12-24T08:18:05.485Z
-TX-10041,2820.88,EUR,NG,Visa,REJECTED,57,2026-01-11T10:48:38.757Z
-TX-10042,4176.81,USD,IN,Mastercard,APPROVED,00,2026-01-13T00:02:46.589Z
-TX-10043,1543.56,GBP,DE,Visa,REJECTED,05,2025-12-22T04:28:24.812Z
-TX-10044,2069.0,EUR,NG,Visa,APPROVED,00,2026-01-05T15:45:05.052Z
-TX-10045,2119.27,GBP,US,Mastercard,APPROVED,00,2026-01-05T15:24:34.657Z
-TX-10046,3684.59,USD,IN,Mastercard,REJECTED,54,2026-01-07T06:46:45.458Z
-TX-10047,721.79,EUR,US,Mastercard,APPROVED,00,2026-01-11T15:10:12.579Z
-TX-10048,494.66,USD,NG,Visa,REJECTED,62,2025-12-21T10:17:38.804Z
-TX-10049,1061.08,USD,NG,Visa,APPROVED,00,2025-12-17T18:31:43.752Z
-TX-10050,1670.43,USD,US,Visa,APPROVED,00,2026-01-09T18:51:35.928Z
-TX-10051,452.83,GBP,NG,Mastercard,REJECTED,54,2025-12-30T05:50:45.211Z
-TX-10052,1667.27,GBP,BR,Mastercard,REJECTED,57,2026-01-04T19:26:53.765Z
-TX-10053,14326.03,EUR,US,Mastercard,REJECTED,65,2025-12-20T17:32:30.432Z
-TX-10054,12927.87,GBP,US,Visa,APPROVED,00,2026-01-04T14:20:19.465Z
-TX-10055,13481.17,GBP,DE,Visa,REJECTED,62,2026-01-08T16:02:21.629Z
-TX-10056,14799.78,EUR,BR,Mastercard,REJECTED,62,2026-01-07T16:00:01.962Z
-TX-10057,215.9,USD,IN,Mastercard,REJECTED,91,2025-12-29T22:47:40.821Z
-TX-10058,1843.06,EUR,NG,Mastercard,APPROVED,00,2025-12-18T19:05:56.334Z
-TX-10059,1230.21,EUR,NG,Visa,REJECTED,57,2026-01-04T04:56:51.927Z
-TX-10060,362.99,USD,US,Mastercard,REJECTED,51,2025-12-29T03:43:51.582Z
-TX-10061,11281.62,USD,DE,Mastercard,REJECTED,65,2025-12-30T03:52:15.080Z
-TX-10062,156.48,GBP,US,Mastercard,APPROVED,00,2025-12-19T18:51:02.570Z
-TX-10063,478.24,GBP,US,Visa,APPROVED,00,2026-01-10T17:27:18.706Z
-TX-10064,1306.04,USD,DE,Mastercard,APPROVED,00,2025-12-26T12:09:41.738Z
-TX-10065,1174.08,EUR,BR,Mastercard,APPROVED,00,2026-01-12T15:00:03.171Z
-TX-10066,1213.84,GBP,IN,Visa,APPROVED,00,2026-01-03T17:04:03.873Z
-TX-10067,973.9,USD,DE,Visa,REJECTED,51,2025-12-22T13:40:27.716Z
-TX-10068,452.84,USD,NG,Mastercard,REJECTED,62,2026-01-05T05:17:16.885Z
-TX-10069,3331.77,GBP,IN,Visa,APPROVED,00,2026-01-09T10:07:05.241Z
-TX-10070,7961.3,EUR,DE,Mastercard,REJECTED,54,2026-01-14T13:41:24.688Z
-TX-10071,592.63,EUR,US,Visa,APPROVED,00,2026-01-03T11:07:51.288Z
-TX-10072,251.32,EUR,NG,Visa,REJECTED,62,2026-01-05T02:23:53.008Z
-TX-10073,14620.06,USD,US,Visa,APPROVED,00,2025-12-22T15:17:17.676Z
-TX-10074,1594.42,EUR,IN,Visa,APPROVED,00,2026-01-01T12:12:04.647Z
-TX-10075,6700.76,USD,US,Visa,REJECTED,05,2025-12-16T15:28:06.381Z
-TX-10076,206.22,EUR,BR,Visa,APPROVED,00,2025-12-17T01:12:38.327Z
-TX-10077,3052.82,GBP,US,Mastercard,APPROVED,00,2025-12-28T17:29:48.895Z
-TX-10078,5949.69,EUR,US,Visa,APPROVED,00,2025-12-17T23:34:59.743Z
-TX-10079,1852.57,EUR,BR,Visa,APPROVED,00,2025-12-19T14:50:24.326Z
-TX-10080,1847.03,USD,DE,Visa,APPROVED,00,2026-01-11T19:16:48.472Z
-TX-10081,8008.05,GBP,BR,Visa,REJECTED,65,2026-01-08T12:14:59.090Z
-TX-10082,13530.13,USD,US,Visa,APPROVED,00,2025-12-23T14:03:36.570Z
-TX-10083,14579.01,EUR,BR,Mastercard,REJECTED,62,2026-01-08T08:05:29.769Z
-TX-10084,1269.78,GBP,IN,Visa,REJECTED,54,2025-12-21T02:21:34.027Z
-TX-10085,8699.53,GBP,BR,Mastercard,REJECTED,61,2026-01-06T02:56:49.006Z
-TX-10086,185.45,USD,US,Mastercard,APPROVED,00,2025-12-22T18:14:20.268Z
-TX-10087,303.81,EUR,IN,Mastercard,APPROVED,00,2026-01-01T13:43:08.054Z
-TX-10088,281.56,GBP,BR,Visa,REJECTED,57,2026-01-08T12:02:12.586Z
-TX-10089,1606.35,GBP,NG,Mastercard,APPROVED,00,2026-01-12T04:07:16.415Z
-TX-10090,151.47,USD,NG,Visa,REJECTED,62,2025-12-31T23:19:39.824Z
-TX-10091,848.39,EUR,DE,Mastercard,APPROVED,00,2025-12-28T01:20:15.174Z
-TX-10092,7593.81,USD,BR,Visa,REJECTED,57,2025-12-22T14:45:45.908Z
-TX-10093,966.24,USD,IN,Mastercard,REJECTED,62,2025-12-17T19:59:05.633Z
-TX-10094,5840.95,USD,BR,Visa,REJECTED,62,2026-01-04T18:21:43.387Z
-TX-10095,93.2,USD,IN,Mastercard,REJECTED,54,2025-12-23T11:08:33.560Z
-TX-10096,198.72,USD,BR,Visa,APPROVED,00,2026-01-13T08:09:54.028Z
-TX-10097,1308.86,USD,IN,Mastercard,APPROVED,00,2025-12-21T13:16:44.111Z
-TX-10098,11576.78,GBP,IN,Mastercard,REJECTED,61,2026-01-01T06:58:04.630Z
-TX-10099,2968.33,EUR,NG,Visa,REJECTED,62,2026-01-13T00:54:51.016Z
-TX-10100,4030.3,USD,BR,Mastercard,REJECTED,57,2025-12-23T17:21:48.895Z
-TX-10101,13931.74,USD,NG,Mastercard,REJECTED,57,2025-12-30T20:23:33.607Z
-TX-10102,451.4,EUR,NG,Visa,REJECTED,62,2025-12-18T21:52:46.509Z
-TX-10103,406.56,GBP,NG,Visa,APPROVED,00,2026-01-06T18:44:13.589Z
-TX-10104,8559.1,USD,BR,Visa,REJECTED,65,2026-01-07T13:45:55.640Z
-TX-10105,15.92,USD,US,Mastercard,REJECTED,54,2025-12-26T06:18:36.088Z
-TX-10106,2077.19,EUR,IN,Visa,APPROVED,00,2025-12-24T13:38:01.697Z
-TX-10107,118.64,USD,NG,Mastercard,APPROVED,00,2025-12-21T12:51:18.142Z
-TX-10108,6480.46,USD,US,Visa,REJECTED,05,2026-01-06T15:21:06.883Z
-TX-10109,14.22,GBP,DE,Mastercard,APPROVED,00,2025-12-24T22:00:51.527Z
-TX-10110,73.34,EUR,DE,Visa,APPROVED,00,2026-01-04T15:39:13.290Z
-TX-10111,656.21,EUR,US,Visa,APPROVED,00,2026-01-05T21:05:25.456Z
-TX-10112,215.08,GBP,US,Mastercard,APPROVED,00,2025-12-29T05:51:03.276Z
-TX-10113,4242.91,GBP,BR,Mastercard,APPROVED,00,2026-01-11T04:16:16.923Z
-TX-10114,405.67,GBP,BR,Visa,REJECTED,62,2026-01-14T03:08:33.572Z
-TX-10115,13674.77,USD,US,Visa,REJECTED,61,2026-01-09T21:56:32.403Z
-TX-10116,1829.62,EUR,DE,Visa,APPROVED,00,2026-01-04T09:08:08.341Z
-TX-10117,10075.94,GBP,DE,Mastercard,APPROVED,00,2026-01-10T00:57:23.239Z
-TX-10118,710.46,EUR,BR,Mastercard,REJECTED,57,2025-12-22T20:41:19.656Z
-TX-10119,2739.55,GBP,BR,Visa,REJECTED,62,2025-12-30T01:37:56.987Z
-TX-10120,1434.79,GBP,IN,Visa,APPROVED,00,2026-01-05T17:21:58.435Z
-TX-10121,5517.54,USD,BR,Visa,REJECTED,62,2025-12-19T23:20:51.742Z
-TX-10122,4119.15,GBP,US,Visa,APPROVED,00,2025-12-17T11:51:27.556Z
-TX-10123,282.68,GBP,NG,Mastercard,APPROVED,00,2026-01-12T09:16:35.860Z
-TX-10124,5246.65,USD,US,Visa,REJECTED,05,2026-01-06T04:08:11.674Z
-TX-10125,240.35,GBP,IN,Mastercard,REJECTED,05,2026-01-11T12:17:32.553Z
-TX-10126,12879.0,USD,BR,Mastercard,APPROVED,00,2026-01-06T00:43:49.214Z
-TX-10127,1827.67,EUR,NG,Mastercard,REJECTED,62,2025-12-16T14:51:16.519Z
-TX-10128,93.87,USD,DE,Mastercard,APPROVED,00,2026-01-08T18:40:21.890Z
-TX-10129,98.54,GBP,DE,Visa,REJECTED,05,2026-01-15T03:14:44.197Z
-TX-10130,12170.63,USD,NG,Mastercard,APPROVED,00,2026-01-15T07:43:14.620Z
-TX-10131,11255.5,EUR,US,Visa,REJECTED,62,2025-12-29T03:13:48.952Z
-TX-10132,282.72,USD,IN,Visa,REJECTED,96,2026-01-10T00:50:13.880Z
-TX-10133,74.7,GBP,NG,Visa,REJECTED,62,2026-01-12T15:47:57.457Z
-TX-10134,223.35,USD,IN,Visa,REJECTED,54,2026-01-08T00:40:31.896Z
-TX-10135,586.62,GBP,IN,Visa,APPROVED,00,2026-01-04T02:28:56.927Z
-TX-10136,14240.97,USD,US,Visa,APPROVED,00,2025-12-30T01:19:47.069Z
-TX-10137,1804.24,GBP,BR,Mastercard,APPROVED,00,2025-12-18T09:35:39.449Z
-TX-10138,1168.24,EUR,US,Mastercard,APPROVED,00,2025-12-20T01:00:55.505Z
-TX-10139,498.59,GBP,US,Mastercard,APPROVED,00,2025-12-16T08:52:17.363Z
-TX-10140,205.81,EUR,BR,Mastercard,REJECTED,62,2026-01-15T04:06:27.933Z
-TX-10141,1070.32,EUR,DE,Mastercard,APPROVED,00,2025-12-20T23:31:59.997Z
-TX-10142,1578.52,GBP,US,Mastercard,APPROVED,00,2026-01-01T17:18:29.614Z
-TX-10143,1085.78,GBP,DE,Mastercard,APPROVED,00,2025-12-28T09:27:49.573Z
-TX-10144,421.32,GBP,US,Mastercard,APPROVED,00,2025-12-27T07:45:56.331Z
-TX-10145,1143.59,USD,NG,Mastercard,APPROVED,00,2026-01-03T23:46:32.263Z
-TX-10146,9051.65,EUR,IN,Mastercard,REJECTED,65,2025-12-26T22:56:23.467Z
-TX-10147,1510.88,USD,NG,Mastercard,APPROVED,00,2026-01-04T13:14:05.690Z
-TX-10148,865.2,GBP,US,Visa,APPROVED,00,2025-12-25T04:05:34.528Z
-TX-10149,1527.75,USD,NG,Mastercard,REJECTED,57,2026-01-03T09:55:19.897Z
-TX-10150,8682.13,EUR,NG,Visa,REJECTED,57,2026-01-07T21:53:06.691Z
-TX-10151,474.21,EUR,DE,Visa,REJECTED,96,2026-01-08T08:30:52.015Z
-TX-10152,1717.28,USD,NG,Visa,REJECTED,57,2025-12-21T23:10:56.668Z
-TX-10153,1781.21,EUR,IN,Mastercard,APPROVED,00,2026-01-09T04:04:24.627Z
-TX-10154,9133.76,USD,BR,Mastercard,REJECTED,62,2025-12-29T15:43:20.193Z
-TX-10155,88.63,USD,BR,Visa,REJECTED,57,2026-01-03T02:42:13.030Z
-TX-10156,10368.49,EUR,NG,Visa,REJECTED,62,2026-01-13T00:36:20.891Z
-TX-10157,1701.87,EUR,NG,Visa,REJECTED,57,2025-12-19T17:01:10.522Z
-TX-10158,8696.48,USD,IN,Visa,REJECTED,61,2025-12-30T19:07:51.552Z
-TX-10159,434.75,GBP,BR,Visa,APPROVED,00,2025-12-17T03:15:19.415Z
-TX-10160,403.63,GBP,IN,Mastercard,APPROVED,00,2026-01-06T01:03:22.073Z
-TX-10161,110.73,GBP,NG,Visa,REJECTED,57,2026-01-11T08:27:15.332Z
-TX-10162,5457.54,EUR,DE,Visa,REJECTED,91,2026-01-14T11:13:25.000Z
-TX-10163,336.54,USD,NG,Mastercard,REJECTED,62,2026-01-03T10:20:58.052Z
-TX-10164,337.39,USD,IN,Mastercard,REJECTED,54,2025-12-20T20:37:20.759Z
-TX-10165,437.21,USD,US,Mastercard,APPROVED,00,2026-01-09T10:05:00.271Z
-TX-10166,13377.97,USD,DE,Mastercard,REJECTED,61,2025-12-18T13:43:16.888Z
-TX-10167,410.07,USD,DE,Visa,APPROVED,00,2026-01-09T00:44:22.003Z
-TX-10168,7966.78,EUR,BR,Visa,REJECTED,62,2026-01-06T22:54:38.023Z
-TX-10169,1684.5,GBP,BR,Mastercard,APPROVED,00,2026-01-13T16:44:52.055Z
-TX-10170,1617.82,GBP,NG,Mastercard,REJECTED,62,2025-12-18T18:20:55.519Z
-TX-10171,969.34,EUR,US,Mastercard,APPROVED,00,2026-01-03T09:55:28.390Z
-TX-10172,780.0,GBP,US,Visa,REJECTED,91,2026-01-12T21:42:04.210Z
-TX-10173,1874.43,EUR,IN,Mastercard,APPROVED,00,2025-12-27T12:54:26.840Z
-TX-10174,11607.54,GBP,DE,Mastercard,APPROVED,00,2025-12-31T02:01:35.911Z
-TX-10175,951.18,GBP,NG,Visa,REJECTED,62,2025-12-31T07:27:48.129Z
-TX-10176,490.33,EUR,IN,Visa,APPROVED,00,2026-01-02T14:33:00.316Z
-TX-10177,634.2,EUR,IN,Mastercard,REJECTED,91,2025-12-25T03:37:09.034Z
-TX-10178,476.35,GBP,DE,Visa,APPROVED,00,2026-01-09T02:24:28.123Z
-TX-10179,12694.57,EUR,DE,Mastercard,REJECTED,62,2025-12-30T14:21:43.940Z
-TX-10180,6086.94,GBP,BR,Visa,APPROVED,00,2025-12-27T22:50:42.451Z
-TX-10181,7973.29,EUR,NG,Mastercard,APPROVED,00,2025-12-20T14:00:29.147Z
-TX-10182,782.83,GBP,DE,Mastercard,APPROVED,00,2026-01-01T02:23:49.256Z
-TX-10183,313.96,GBP,IN,Visa,APPROVED,00,2025-12-26T15:38:21.455Z
-TX-10184,1073.03,USD,IN,Visa,REJECTED,91,2025-12-26T19:24:39.440Z
-TX-10185,5067.58,GBP,NG,Mastercard,REJECTED,62,2025-12-25T01:24:39.849Z
-TX-10186,10547.71,EUR,IN,Mastercard,REJECTED,62,2025-12-27T05:10:23.042Z
-TX-10187,279.72,USD,IN,Visa,APPROVED,00,2026-01-09T13:06:48.682Z
-TX-10188,1749.86,EUR,BR,Mastercard,APPROVED,00,2025-12-28T12:58:20.940Z
-TX-10189,1369.3,GBP,IN,Visa,APPROVED,00,2025-12-30T04:55:14.579Z
-TX-10190,226.98,GBP,US,Visa,APPROVED,00,2025-12-20T20:19:51.201Z
-TX-10191,6454.36,USD,US,Mastercard,APPROVED,00,2025-12-24T11:23:04.453Z
-TX-10192,39.42,USD,US,Visa,REJECTED,91,2026-01-01T19:25:37.816Z
-TX-10193,5918.29,EUR,BR,Mastercard,REJECTED,57,2026-01-02T00:39:50.702Z
-TX-10194,10135.33,GBP,US,Mastercard,REJECTED,61,2026-01-04T20:57:44.781Z
-TX-10195,1466.14,GBP,BR,Visa,REJECTED,57,2025-12-28T19:46:05.784Z
-TX-10196,60.64,GBP,NG,Visa,REJECTED,62,2026-01-06T13:24:08.100Z
-TX-10197,875.58,GBP,DE,Mastercard,APPROVED,00,2026-01-05T12:09:03.430Z
-TX-10198,75.85,USD,BR,Visa,REJECTED,62,2026-01-04T22:26:29.849Z
-TX-10199,11080.92,GBP,DE,Mastercard,APPROVED,00,2025-12-24T13:59:22.864Z
+transaction_id,amount,currency,country,card_type,status,gateway_code,timestamp,required_tools,demo_required_capabilities
+TX-QUANTUM-WIN,25000.0,USD,NG,Visa,REJECTED,05,2026-01-16T10:56:13.702Z,"['get_transaction', 'get_compliance_rules', 'get_incidents']","['transaction_status', 'policy_violation', 'system_diagnostics']"
+TX-QADV-1,12000.0,USD,BR,Visa,REJECTED,61,2026-01-14T05:40:03.872Z,"['get_transaction', 'get_risk_result', 'get_compliance_rules', 'get_fraud_alert']",
+TX-QADV-2,15000.0,EUR,NG,Mastercard,REJECTED,62,2026-01-17T05:36:50.282Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-QADV-3,8000.0,GBP,IN,Mastercard,REJECTED,57,2026-01-16T11:23:37.242Z,"['get_transaction', 'get_compliance_rules']",
+TX-QADV-4,9000.0,USD,DE,Visa,REJECTED,05,2026-01-17T00:25:19.698Z,"['get_transaction', 'get_compliance_rules']",
+TX-QADV-3,8000.0,GBP,IN,Mastercard,REJECTED,57,2026-01-17T09:52:47.496Z,"['get_transaction', 'get_compliance_rules']",
+TX-10000,320.34,GBP,NG,Visa,APPROVED,00,2025-12-26T10:00:10.339Z,['get_transaction'],
+TX-10001,14645.34,GBP,IN,Mastercard,REJECTED,61,2026-01-04T01:03:14.472Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10002,1525.05,GBP,NG,Mastercard,REJECTED,62,2025-12-22T00:30:02.514Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10003,392.36,USD,DE,Mastercard,APPROVED,00,2025-12-24T12:23:25.283Z,['get_transaction'],
+TX-10004,1921.64,USD,US,Visa,APPROVED,00,2025-12-23T18:55:18.970Z,['get_transaction'],
+TX-10005,1103.07,USD,BR,Mastercard,REJECTED,62,2026-01-10T18:34:50.109Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10006,7085.05,EUR,IN,Mastercard,APPROVED,00,2026-01-02T00:11:48.067Z,['get_transaction'],
+TX-10007,1117.45,GBP,IN,Visa,REJECTED,05,2026-01-12T17:23:51.617Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10008,698.89,USD,US,Visa,REJECTED,05,2025-12-23T22:29:11.200Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10009,7364.69,USD,BR,Mastercard,REJECTED,62,2025-12-20T22:34:21.312Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10010,1036.85,USD,IN,Visa,APPROVED,00,2026-01-16T14:12:57.763Z,['get_transaction'],
+TX-10011,1955.07,USD,US,Visa,APPROVED,00,2025-12-19T18:03:14.527Z,['get_transaction'],
+TX-10012,91.63,EUR,US,Visa,REJECTED,05,2026-01-10T11:41:30.462Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10013,10831.85,USD,NG,Mastercard,REJECTED,57,2025-12-28T00:51:43.335Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10014,454.88,USD,US,Visa,APPROVED,00,2026-01-01T15:06:32.864Z,['get_transaction'],
+TX-10015,344.5,EUR,DE,Visa,APPROVED,00,2026-01-11T08:51:01.298Z,['get_transaction'],
+TX-10016,1938.63,USD,BR,Mastercard,REJECTED,62,2026-01-08T02:26:21.478Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10017,231.26,EUR,DE,Visa,REJECTED,05,2025-12-18T08:10:11.298Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10018,177.84,USD,US,Mastercard,APPROVED,00,2025-12-25T18:26:57.351Z,['get_transaction'],
+TX-10019,14125.87,EUR,BR,Visa,REJECTED,65,2026-01-06T22:37:32.182Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10020,2877.28,EUR,BR,Mastercard,REJECTED,57,2026-01-13T07:53:38.431Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10021,12239.7,USD,US,Mastercard,REJECTED,05,2026-01-09T20:02:56.064Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10022,673.14,GBP,US,Mastercard,APPROVED,00,2025-12-30T17:54:33.480Z,['get_transaction'],
+TX-10023,358.32,USD,US,Visa,APPROVED,00,2026-01-11T17:35:29.419Z,['get_transaction'],
+TX-10024,401.92,GBP,BR,Visa,APPROVED,00,2026-01-12T07:40:47.100Z,"['get_transaction', 'get_compliance_rules']",
+TX-10025,6858.16,EUR,BR,Visa,REJECTED,05,2025-12-20T18:11:15.025Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10026,1465.18,GBP,NG,Visa,REJECTED,62,2026-01-02T09:27:24.576Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10027,4039.45,GBP,IN,Mastercard,REJECTED,05,2025-12-28T19:39:32.522Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10028,274.35,USD,NG,Visa,APPROVED,00,2026-01-03T11:16:52.382Z,['get_transaction'],
+TX-10029,473.67,USD,BR,Visa,APPROVED,00,2026-01-15T23:49:27.835Z,"['get_transaction', 'get_compliance_rules']",
+TX-10030,429.0,GBP,IN,Visa,APPROVED,00,2025-12-22T22:53:39.015Z,['get_transaction'],
+TX-10031,1135.28,EUR,DE,Mastercard,APPROVED,00,2026-01-09T22:02:27.601Z,['get_transaction'],
+TX-10032,13224.08,GBP,IN,Mastercard,REJECTED,05,2025-12-22T04:18:55.016Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10033,1577.63,USD,US,Visa,APPROVED,00,2026-01-14T11:40:51.043Z,['get_transaction'],
+TX-10034,925.13,EUR,IN,Visa,APPROVED,00,2026-01-12T23:01:05.000Z,['get_transaction'],
+TX-10035,10252.05,USD,IN,Visa,REJECTED,61,2025-12-27T12:41:44.521Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10036,143.55,EUR,BR,Mastercard,APPROVED,00,2026-01-12T14:30:46.400Z,['get_transaction'],
+TX-10037,252.32,USD,IN,Visa,APPROVED,00,2025-12-25T18:52:44.211Z,['get_transaction'],
+TX-10038,1662.05,USD,DE,Mastercard,APPROVED,00,2026-01-10T10:18:36.096Z,['get_transaction'],
+TX-10039,1690.86,GBP,DE,Visa,REJECTED,05,2026-01-02T13:55:16.340Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10040,1800.81,USD,IN,Visa,REJECTED,05,2025-12-29T00:43:32.080Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10041,1685.66,GBP,US,Visa,APPROVED,00,2025-12-20T03:18:50.370Z,['get_transaction'],
+TX-10042,7692.21,GBP,DE,Visa,APPROVED,00,2026-01-15T01:04:07.466Z,['get_transaction'],
+TX-10043,445.77,EUR,BR,Mastercard,REJECTED,62,2026-01-16T02:03:14.927Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10044,196.75,USD,NG,Visa,REJECTED,62,2026-01-14T20:56:25.274Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10045,10172.75,GBP,BR,Visa,REJECTED,57,2025-12-23T23:48:22.025Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10046,9323.75,USD,US,Mastercard,APPROVED,00,2026-01-09T15:39:00.800Z,['get_transaction'],
+TX-10047,14311.56,EUR,DE,Mastercard,REJECTED,61,2026-01-04T03:05:46.005Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10048,1789.4,GBP,BR,Visa,REJECTED,62,2025-12-24T10:02:48.849Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10049,11530.47,EUR,IN,Mastercard,REJECTED,57,2026-01-01T10:15:50.256Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10050,887.4,USD,DE,Mastercard,REJECTED,05,2026-01-02T17:07:43.853Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10051,4866.83,GBP,DE,Visa,REJECTED,62,2026-01-04T18:31:49.897Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10052,36.3,GBP,DE,Visa,APPROVED,00,2026-01-13T11:00:59.105Z,['get_transaction'],
+TX-10053,2411.82,GBP,NG,Mastercard,REJECTED,62,2025-12-26T04:20:14.963Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10054,1577.62,EUR,DE,Visa,REJECTED,05,2025-12-30T16:04:53.602Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10055,7793.33,GBP,US,Visa,APPROVED,00,2025-12-28T00:08:13.985Z,['get_transaction'],
+TX-10056,334.13,GBP,DE,Visa,REJECTED,05,2026-01-04T15:16:38.004Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10057,141.51,EUR,BR,Visa,REJECTED,62,2026-01-04T13:21:34.615Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10058,9150.6,USD,NG,Visa,REJECTED,65,2026-01-12T10:42:57.424Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10059,14904.56,GBP,DE,Mastercard,REJECTED,05,2026-01-13T19:47:45.944Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10060,5038.52,GBP,BR,Mastercard,REJECTED,57,2026-01-13T16:59:52.780Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10061,7932.16,EUR,NG,Mastercard,REJECTED,57,2025-12-31T05:20:39.506Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10062,256.98,USD,US,Visa,APPROVED,00,2025-12-20T00:57:52.173Z,['get_transaction'],
+TX-10063,10763.75,GBP,NG,Mastercard,APPROVED,00,2025-12-18T01:09:54.377Z,"['get_transaction', 'get_compliance_rules']",
+TX-10064,1213.17,USD,BR,Mastercard,REJECTED,57,2025-12-27T06:06:32.869Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10065,1022.99,USD,BR,Mastercard,REJECTED,57,2026-01-05T07:00:12.814Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10066,270.5,USD,IN,Mastercard,APPROVED,00,2026-01-08T15:13:45.587Z,['get_transaction'],
+TX-10067,59.59,GBP,NG,Mastercard,REJECTED,57,2026-01-15T13:10:12.116Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10068,13709.11,USD,BR,Mastercard,APPROVED,00,2025-12-28T02:26:33.731Z,['get_transaction'],
+TX-10069,1198.62,EUR,DE,Visa,APPROVED,00,2026-01-09T21:12:21.776Z,['get_transaction'],
+TX-10070,11014.12,USD,US,Mastercard,APPROVED,00,2026-01-05T15:45:33.987Z,['get_transaction'],
+TX-10071,483.75,USD,US,Visa,APPROVED,00,2025-12-27T16:47:14.554Z,['get_transaction'],
+TX-10072,11631.81,EUR,DE,Mastercard,APPROVED,00,2025-12-28T14:05:38.494Z,['get_transaction'],
+TX-10073,379.94,GBP,US,Visa,APPROVED,00,2026-01-14T08:35:45.882Z,['get_transaction'],
+TX-10074,983.8,USD,US,Mastercard,APPROVED,00,2026-01-08T06:58:29.524Z,['get_transaction'],
+TX-10075,12104.63,EUR,DE,Visa,REJECTED,62,2025-12-29T00:35:58.572Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10076,1869.19,GBP,BR,Mastercard,REJECTED,57,2025-12-24T21:09:57.612Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10077,867.0,USD,DE,Mastercard,APPROVED,00,2025-12-20T21:33:09.384Z,['get_transaction'],
+TX-10078,3077.93,EUR,US,Mastercard,REJECTED,05,2025-12-26T01:27:05.425Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10079,3704.23,USD,IN,Visa,APPROVED,00,2025-12-27T11:36:50.032Z,['get_transaction'],
+TX-10080,1257.55,USD,BR,Visa,REJECTED,62,2025-12-22T08:45:55.408Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10081,1074.01,EUR,DE,Mastercard,REJECTED,05,2026-01-09T18:02:19.357Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10082,222.45,USD,NG,Mastercard,REJECTED,62,2026-01-15T21:45:22.804Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10083,3509.39,EUR,NG,Mastercard,APPROVED,00,2026-01-02T18:24:11.605Z,['get_transaction'],
+TX-10084,489.7,EUR,DE,Mastercard,REJECTED,05,2025-12-19T17:28:41.495Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10085,6235.42,USD,US,Mastercard,APPROVED,00,2025-12-26T15:45:56.531Z,['get_transaction'],
+TX-10086,13734.65,USD,NG,Visa,REJECTED,57,2025-12-26T16:51:27.514Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10087,1142.87,EUR,US,Mastercard,APPROVED,00,2026-01-02T20:17:00.208Z,['get_transaction'],
+TX-10088,951.21,EUR,NG,Mastercard,APPROVED,00,2026-01-15T23:55:14.926Z,['get_transaction'],
+TX-10089,335.67,USD,IN,Mastercard,APPROVED,00,2026-01-14T12:18:42.850Z,['get_transaction'],
+TX-10090,6411.6,EUR,DE,Visa,APPROVED,00,2026-01-09T16:09:39.744Z,['get_transaction'],
+TX-10091,64.66,EUR,NG,Mastercard,REJECTED,57,2025-12-27T19:16:10.036Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10092,7386.02,EUR,BR,Visa,APPROVED,00,2025-12-26T03:45:04.454Z,"['get_transaction', 'get_compliance_rules']",
+TX-10093,1608.54,USD,BR,Visa,REJECTED,57,2025-12-21T00:04:38.718Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10094,432.15,EUR,IN,Visa,APPROVED,00,2026-01-03T06:21:24.770Z,['get_transaction'],
+TX-10095,8173.65,USD,BR,Mastercard,REJECTED,57,2026-01-16T06:43:11.006Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10096,5711.78,EUR,DE,Visa,APPROVED,00,2026-01-05T16:23:41.265Z,['get_transaction'],
+TX-10097,84.11,GBP,US,Mastercard,APPROVED,00,2025-12-29T03:39:43.151Z,['get_transaction'],
+TX-10098,3577.76,EUR,DE,Mastercard,APPROVED,00,2026-01-16T17:25:40.498Z,['get_transaction'],
+TX-10099,5393.72,GBP,BR,Mastercard,REJECTED,57,2026-01-02T18:48:45.056Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10100,9207.09,USD,US,Mastercard,APPROVED,00,2025-12-25T18:54:25.942Z,['get_transaction'],
+TX-10101,100.29,GBP,BR,Mastercard,APPROVED,00,2026-01-10T10:47:27.729Z,['get_transaction'],
+TX-10102,519.63,EUR,US,Mastercard,APPROVED,00,2025-12-18T11:06:37.256Z,['get_transaction'],
+TX-10103,66.3,GBP,NG,Mastercard,REJECTED,57,2026-01-07T15:12:53.652Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10104,464.92,EUR,US,Mastercard,APPROVED,00,2026-01-06T06:48:05.448Z,['get_transaction'],
+TX-10105,11325.91,USD,IN,Mastercard,APPROVED,00,2026-01-09T22:22:43.619Z,"['get_transaction', 'get_compliance_rules']",
+TX-10106,1146.17,GBP,DE,Visa,REJECTED,05,2025-12-23T09:42:58.147Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10107,14856.93,USD,NG,Mastercard,REJECTED,57,2025-12-28T03:13:52.999Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10108,132.28,GBP,BR,Visa,REJECTED,62,2026-01-09T04:50:36.149Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10109,1432.95,USD,BR,Visa,REJECTED,57,2026-01-05T16:33:36.821Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10110,9988.66,USD,US,Mastercard,APPROVED,00,2026-01-03T13:00:46.730Z,['get_transaction'],
+TX-10111,66.37,USD,US,Mastercard,APPROVED,00,2025-12-26T16:57:25.803Z,['get_transaction'],
+TX-10112,13188.45,EUR,US,Visa,REJECTED,65,2025-12-23T16:18:27.511Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10113,269.64,GBP,IN,Visa,REJECTED,05,2025-12-28T11:33:04.097Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10114,100.6,USD,IN,Visa,APPROVED,00,2026-01-01T15:22:34.349Z,['get_transaction'],
+TX-10115,1299.76,GBP,BR,Visa,REJECTED,62,2026-01-04T00:43:43.832Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10116,14564.09,USD,US,Visa,APPROVED,00,2026-01-09T15:19:27.569Z,['get_transaction'],
+TX-10117,181.66,USD,NG,Mastercard,REJECTED,62,2026-01-14T00:44:28.687Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10118,1701.24,USD,US,Visa,APPROVED,00,2025-12-22T16:54:23.483Z,['get_transaction'],
+TX-10119,1944.02,GBP,NG,Mastercard,REJECTED,57,2025-12-26T08:44:19.763Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10120,35.77,GBP,US,Mastercard,REJECTED,05,2026-01-07T09:16:08.767Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10121,220.39,GBP,DE,Mastercard,APPROVED,00,2025-12-28T01:23:41.820Z,['get_transaction'],
+TX-10122,1932.04,GBP,BR,Visa,REJECTED,57,2025-12-27T00:51:01.385Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10123,1988.74,EUR,IN,Mastercard,APPROVED,00,2026-01-02T06:46:40.687Z,['get_transaction'],
+TX-10124,411.01,USD,US,Visa,REJECTED,05,2025-12-19T19:04:05.737Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10125,9329.71,EUR,DE,Mastercard,REJECTED,62,2025-12-20T05:18:34.116Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10126,13166.15,GBP,NG,Mastercard,REJECTED,57,2025-12-29T15:10:27.914Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10127,10731.22,EUR,IN,Visa,REJECTED,61,2025-12-31T07:10:10.765Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10128,497.7,GBP,IN,Visa,REJECTED,05,2025-12-26T16:48:23.743Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10129,6007.28,USD,DE,Visa,REJECTED,05,2025-12-31T23:37:31.161Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10130,296.13,GBP,NG,Visa,APPROVED,00,2025-12-30T14:44:32.985Z,"['get_transaction', 'get_compliance_rules']",
+TX-10131,960.88,EUR,DE,Mastercard,APPROVED,00,2025-12-29T14:13:05.070Z,['get_transaction'],
+TX-10132,349.01,USD,BR,Visa,REJECTED,57,2025-12-26T15:03:03.909Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10133,1119.03,GBP,BR,Visa,REJECTED,57,2025-12-18T16:11:09.054Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10134,1286.42,GBP,NG,Visa,REJECTED,57,2026-01-02T09:27:35.577Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10135,11936.59,EUR,NG,Visa,REJECTED,62,2025-12-24T00:50:40.723Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10136,8283.14,GBP,IN,Mastercard,APPROVED,00,2025-12-27T16:20:17.209Z,"['get_transaction', 'get_compliance_rules']",
+TX-10137,2885.55,GBP,NG,Mastercard,REJECTED,57,2026-01-07T22:54:51.021Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10138,274.12,GBP,IN,Mastercard,APPROVED,00,2026-01-15T19:50:22.186Z,['get_transaction'],
+TX-10139,1020.94,USD,IN,Mastercard,REJECTED,62,2025-12-31T07:47:52.409Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10140,8694.58,GBP,IN,Visa,APPROVED,00,2025-12-27T19:53:14.644Z,['get_transaction'],
+TX-10141,10682.0,EUR,IN,Mastercard,APPROVED,00,2026-01-06T04:10:20.979Z,['get_transaction'],
+TX-10142,11745.04,USD,IN,Mastercard,REJECTED,05,2025-12-22T07:24:44.779Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10143,8472.73,GBP,IN,Mastercard,APPROVED,00,2025-12-22T22:44:24.074Z,"['get_transaction', 'get_compliance_rules']",
+TX-10144,6245.08,GBP,US,Mastercard,REJECTED,05,2026-01-15T23:04:42.025Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10145,13677.43,USD,US,Mastercard,REJECTED,65,2026-01-15T02:19:04.668Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10146,1662.51,USD,BR,Mastercard,APPROVED,00,2026-01-10T13:41:42.993Z,['get_transaction'],
+TX-10147,62.02,USD,DE,Visa,REJECTED,05,2025-12-31T10:53:10.660Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10148,370.98,EUR,US,Mastercard,APPROVED,00,2026-01-11T22:39:34.213Z,['get_transaction'],
+TX-10149,435.59,EUR,DE,Mastercard,APPROVED,00,2026-01-13T12:26:35.496Z,['get_transaction'],
+TX-10150,785.03,EUR,DE,Mastercard,APPROVED,00,2025-12-25T22:22:55.545Z,['get_transaction'],
+TX-10151,1671.26,EUR,NG,Visa,REJECTED,62,2025-12-24T21:17:06.988Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10152,4847.67,GBP,DE,Mastercard,REJECTED,05,2025-12-29T23:56:13.178Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10153,8127.11,EUR,NG,Visa,APPROVED,00,2026-01-11T22:00:54.608Z,['get_transaction'],
+TX-10154,425.29,EUR,NG,Visa,REJECTED,05,2025-12-27T00:29:33.533Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10155,5576.08,USD,US,Visa,REJECTED,05,2025-12-20T13:58:46.567Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10156,379.27,GBP,NG,Mastercard,APPROVED,00,2026-01-14T04:05:37.309Z,['get_transaction'],
+TX-10157,68.54,USD,BR,Mastercard,APPROVED,00,2026-01-07T12:18:41.103Z,['get_transaction'],
+TX-10158,62.87,USD,DE,Mastercard,APPROVED,00,2026-01-09T15:01:51.063Z,['get_transaction'],
+TX-10159,161.04,GBP,BR,Mastercard,REJECTED,62,2026-01-07T15:23:30.549Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10160,8221.27,EUR,US,Visa,REJECTED,61,2025-12-19T01:18:20.361Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10161,12535.67,GBP,DE,Visa,REJECTED,62,2025-12-21T08:20:02.965Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_fraud_alert']",
+TX-10162,14099.14,USD,US,Mastercard,APPROVED,00,2026-01-13T04:00:13.476Z,['get_transaction'],
+TX-10163,743.62,EUR,DE,Mastercard,APPROVED,00,2025-12-19T13:50:54.052Z,['get_transaction'],
+TX-10164,8685.64,EUR,DE,Visa,APPROVED,00,2025-12-21T20:26:35.744Z,['get_transaction'],
+TX-10165,1898.94,EUR,US,Mastercard,APPROVED,00,2026-01-11T13:31:21.327Z,['get_transaction'],
+TX-10166,19.49,USD,IN,Mastercard,REJECTED,05,2026-01-03T05:45:15.570Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10167,75.26,USD,DE,Mastercard,APPROVED,00,2025-12-26T05:34:51.887Z,['get_transaction'],
+TX-10168,106.74,USD,IN,Mastercard,REJECTED,05,2025-12-23T01:16:23.426Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10169,9287.85,EUR,IN,Visa,REJECTED,62,2025-12-18T21:12:19.369Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10170,12673.3,USD,IN,Mastercard,APPROVED,00,2026-01-14T04:05:41.291Z,['get_transaction'],
+TX-10171,1768.05,GBP,US,Mastercard,REJECTED,62,2026-01-03T20:49:41.097Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10172,165.4,EUR,NG,Visa,REJECTED,62,2026-01-08T15:17:41.766Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10173,1366.91,EUR,IN,Mastercard,APPROVED,00,2026-01-05T12:03:20.065Z,['get_transaction'],
+TX-10174,8240.58,USD,NG,Mastercard,REJECTED,62,2025-12-26T18:29:05.360Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10175,1705.39,USD,DE,Mastercard,REJECTED,05,2025-12-19T05:39:51.854Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10176,9908.8,GBP,NG,Visa,REJECTED,57,2026-01-01T04:42:49.216Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10177,2254.13,USD,DE,Visa,APPROVED,00,2025-12-22T19:01:01.956Z,['get_transaction'],
+TX-10178,12562.39,USD,IN,Visa,REJECTED,65,2026-01-07T17:27:08.495Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10179,199.11,GBP,NG,Visa,REJECTED,62,2025-12-24T23:09:01.867Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10180,699.63,USD,BR,Visa,REJECTED,62,2026-01-11T00:26:13.672Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10181,1500.85,USD,DE,Mastercard,REJECTED,05,2026-01-16T02:24:18.227Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10182,1100.31,USD,IN,Visa,APPROVED,00,2025-12-25T04:54:46.852Z,['get_transaction'],
+TX-10183,9223.54,EUR,NG,Mastercard,REJECTED,62,2025-12-28T23:44:18.904Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10184,251.76,GBP,BR,Mastercard,REJECTED,57,2025-12-31T08:23:10.518Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10185,105.34,GBP,BR,Mastercard,REJECTED,57,2026-01-07T22:57:36.085Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10186,6145.3,EUR,NG,Visa,REJECTED,62,2025-12-31T20:16:49.596Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10187,654.32,USD,NG,Mastercard,APPROVED,00,2025-12-31T15:41:24.487Z,['get_transaction'],
+TX-10188,369.25,USD,DE,Mastercard,APPROVED,00,2025-12-21T21:35:18.782Z,['get_transaction'],
+TX-10189,427.62,EUR,DE,Visa,REJECTED,05,2026-01-11T17:57:45.815Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason']",
+TX-10190,1480.87,USD,BR,Mastercard,APPROVED,00,2025-12-20T23:36:03.827Z,['get_transaction'],
+TX-10191,12420.34,USD,DE,Mastercard,REJECTED,62,2025-12-21T13:10:55.874Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10192,181.21,USD,IN,Mastercard,APPROVED,00,2025-12-21T04:16:48.453Z,['get_transaction'],
+TX-10193,300.62,GBP,DE,Visa,APPROVED,00,2025-12-21T11:02:20.351Z,['get_transaction'],
+TX-10194,455.91,USD,NG,Mastercard,APPROVED,00,2025-12-19T12:21:58.612Z,['get_transaction'],
+TX-10195,1506.85,GBP,NG,Visa,REJECTED,62,2025-12-30T19:08:18.334Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules']",
+TX-10196,14467.65,EUR,BR,Mastercard,APPROVED,00,2026-01-15T12:13:00.446Z,"['get_transaction', 'get_compliance_rules']",
+TX-10197,14085.75,GBP,NG,Visa,REJECTED,57,2026-01-02T17:42:33.863Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10198,12550.64,EUR,BR,Mastercard,REJECTED,62,2026-01-03T05:42:33.419Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",
+TX-10199,11649.3,USD,IN,Visa,REJECTED,62,2026-01-08T17:21:14.820Z,"['get_transaction', 'get_risk_result', 'get_gateway_reason', 'get_compliance_rules', 'get_fraud_alert']",

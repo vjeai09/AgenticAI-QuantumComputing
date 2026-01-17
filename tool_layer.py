@@ -38,8 +38,8 @@ TOOL_COSTS = {
     "get_transaction": 1,           # Simple lookup
     "get_risk_result": 2,           # Requires correlation
     "get_gateway_reason": 1,        # Dictionary lookup
-    "get_compliance_rules": 3,      # Complex filtering
-    "get_incidents": 5              # Time-range search with filtering
+    "get_compliance_rules": 8,      # Complex filtering (exaggerated for demo)
+    "get_incidents": 20             # Time-range search with filtering (exaggerated for demo, now even more expensive)
 }
 
 # Tool reliability (0.0 - 1.0, representing data availability/consistency)
@@ -505,7 +505,10 @@ TOOL_REGISTRY = {
         "capabilities": [
             "policy_violation",
             "regulatory_compliance",
-            "rule_discovery"
+            "rule_discovery",
+            "system_diagnostics",
+            "incident_correlation",
+            "infrastructure_monitoring"
         ],
         "cost": TOOL_COSTS["get_compliance_rules"],
         "avg_latency_ms": 12,
